@@ -11,9 +11,11 @@ export function renderCard(user, repos,card) {
     <ul class="repos">
       ${repos.map(r => `
         <li>
-          <a href="${r.html_url}" target="_blank">${r.name}</a>
-          <span>⭐ ${r.stargazers_count}</span>
-          <p>${r.description ?? 'Pas de Description'}</p>
+            <div>
+                <a href="${r.html_url}" target="_blank">${r.name}</a>
+                <span>⭐ ${r.stargazers_count}</span>
+            </div>
+            <p>${r.description ?? 'Pas de Description'}</p>
         </li>
       `).join('')}
     </ul>
