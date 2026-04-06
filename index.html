@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Users</title>
+  <link rel="stylesheet" href="/src/style.css" />
+  <script type="module" src="/src/main.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>GitHub Users</h1>
+    <div class="search">
+      <input class="searchInput" type="text" placeholder="Nom d'utilisateur GitHub..." />
+      <button class="searchBtn">Rechercher</button>
+    </div>
+    <p class="statusMsg"></p>
+  </header>
+  <main>
+    <div class="loader hidden">Chargement...</div>
+    <div class="gitCard"></div>
+  </main>
+</body>
+</html>
